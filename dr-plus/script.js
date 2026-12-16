@@ -325,7 +325,7 @@ setCurrency(currentCur);
 setLanguage(currentLang);
 
 /* Calm GSAP + ScrollTrigger + Lenis Medical Motion */
-(function initCentro Médico Dr. PlusMotion() {
+(function initClinicMotion() {
     if (reducedMotion || !window.gsap) return;
     gsap.registerPlugin(ScrollTrigger);
 

@@ -325,7 +325,7 @@ setCurrency(currentCur);
 setLanguage(currentLang);
 
 /* Calm GSAP + ScrollTrigger + Lenis Medical Motion */
-(function initClínica Máxima EstéticaMotion() {
+(function initClinicMotion() {
     if (reducedMotion || !window.gsap) return;
     gsap.registerPlugin(ScrollTrigger);
 
