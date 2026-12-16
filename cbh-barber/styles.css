@@ -1,12 +1,12 @@
 :root {
-    --bg: #080706;
-    --surface: #110f0d;
+    --bg: #08090c;
+    --surface: #101218;
     --ink: #f4efe6;
     --ink-soft: #d6cfc3;
     --muted: #9a9184;
     --hairline: rgba(244, 239, 230, 0.14);
     --hairline-strong: rgba(244, 239, 230, 0.3);
-    --accent: #d4af68;
+    --accent: #d98245;
     --accent-glow: rgba(212, 175, 104, 0.32);
     --whatsapp: #25d366;
     --whatsapp-hover: #35e376;

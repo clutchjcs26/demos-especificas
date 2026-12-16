@@ -7,8 +7,8 @@ const CURRENCIES = {
 
 const TRANSLATIONS = {
     pt: {
-        pageTitle: "Clínica Máxima Estética — Medicina Estética & Exames · Maculusso",
-        "brand.sub": "Medicina Estética & Exames · Maculusso",
+        pageTitle: "Clínica Máxima Estética — Estética Médica & Exames · Maculusso",
+        "brand.sub": "Estética Médica & Exames · Maculusso",
         "nav.stats": "Indicadores",
         "nav.spec": "Especialidades",
         "nav.team": "Corpo Clínico",
@@ -16,7 +16,7 @@ const TRANSLATIONS = {
         "header.cta": "Marcar Consulta ↗",
         "header.ctaMobile": "Agendar no WhatsApp",
         "hero.status": "Vagas disponíveis hoje · Maculusso · Av. Cmdt. Valódia",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Cuidado médico</span></span><span class="mask-line"><span class="mask-inner"><em>claro, sereno</em></span></span><span class="mask-line"><span class="mask-inner">e sem espera.</span></span>',
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Medicina estética</span></span><span class="mask-line"><span class="mask-inner"><em>com rigor clínico</em></span></span><span class="mask-line"><span class="mask-inner">no Maculusso.</span></span>',
         "hero.lead": "Consultas com honorários transparentes, ECG e análises clínicas no local, e laudos enviados em PDF em 24 horas — agendamento direto no WhatsApp.",
         "hero.ctaPrimary": "Agendar Consulta →",
         "hero.ctaSecondary": "Explorar Especialidades",
@@ -74,8 +74,8 @@ const TRANSLATIONS = {
         waFee: "Valor estimado",
     },
     en: {
-        pageTitle: "Clínica Máxima Estética — Aesthetic Medicine & Lab · Maculusso",
-        "brand.sub": "Aesthetic Medicine & Lab · Maculusso",
+        pageTitle: "Clínica Máxima Estética — Medical Aesthetics & Lab · Maculusso",
+        "brand.sub": "Medical Aesthetics & Lab · Maculusso",
         "nav.stats": "Metrics",
         "nav.spec": "Specialties",
         "nav.team": "Doctors",
@@ -143,10 +143,130 @@ const TRANSLATIONS = {
 };
 
 const SPECIALTIES = [
-    { value: "general", num: "01", priceAoa: 15000, img: "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=82", pt: { short: "Clínica Geral", status: "Vagas hoje", note: "Consulta completa", title: "Clínica Geral & Família", desc: "Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo.", items: ["Avaliação clínica completa e sinais vitais", "Prescrição digital e pedido de exames", "Acompanhamento de resultados via WhatsApp"] }, en: { short: "General Care", status: "Slots today", note: "Full visit", title: "General & Family Care", desc: "Preventive checkups, attentive diagnosis, prescriptions, and ongoing family care.", items: ["Comprehensive clinical & vitals assessment", "Digital prescriptions & lab referrals", "Follow-up result review via WhatsApp"] } },
-    { value: "pediatrics", num: "02", priceAoa: 18000, img: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1000&q=82", pt: { short: "Pediatria", status: "Atendimento suave", note: "Consulta pediátrica", title: "Pediatria Dedicada", desc: "Cuidado especializado para bebés, crianças e adolescentes num ambiente tranquilo.", items: ["Consultório acolhedor preparado para crianças", "Plano de crescimento e vacinação atualizado", "Apoio direto aos pais pós-consulta"] }, en: { short: "Pediatrics", status: "Gentle care", note: "Pediatric visit", title: "Dedicated Pediatrics", desc: "Specialized care for infants, children, and teens in a warm, calm setting.", items: ["Calm, child-friendly consultation room", "Growth tracking & immunization guidance", "Direct post-visit parent support"] } },
-    { value: "cardiology", num: "03", priceAoa: 28000, img: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1000&q=82", pt: { short: "Cardiologia", status: "ECG incluído", note: "Consulta + ECG", title: "Cardiologia Moderna", desc: "Avaliação do coração, controlo da pressão arterial e diagnóstico preciso no local.", items: ["Eletrocardiograma (ECG) realizado na hora", "Avaliação de hipertensão e risco cardiovascular", "Relatório médico pronto no mesmo dia"] }, en: { short: "Cardiology", status: "ECG included", note: "Visit + ECG", title: "Modern Cardiology", desc: "Heart health evaluation, blood pressure care, and accurate on-site ECG.", items: ["On-site 12-lead ECG included", "Hypertension & preventive heart screening", "Same-day clinical summary report"] } },
-    { value: "lab", num: "04", priceAoa: 8000, isFrom: true, img: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=82", pt: { short: "Laboratório", status: "Laudo em 24h", note: "Análises clínicas", title: "Laboratório Próprio", desc: "Exames de rotina e testes rápidos com envio seguro dos resultados em PDF.", items: ["Colheita rápida e sem filas de manhã", "Hemograma, perfil lipídico, glicemia e mais", "Envio confidencial em PDF pelo WhatsApp/Email"] }, en: { short: "24h Lab", status: "24h PDF reports", note: "Lab panels", title: "On-Site Laboratory", desc: "Routine blood panels and rapid tests with secure digital PDF delivery.", items: ["Fast morning sample collection, zero queues", "Full blood panels, lipids, glucose & rapid tests", "Confidential PDF report via WhatsApp/Email"] } },
+    {
+        "value": "general",
+        "num": "01",
+        "priceAoa": 30000,
+        "isFrom": false,
+        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=84",
+        "pt": {
+            "short": "Estética Facial",
+            "status": "Avaliação médica",
+            "note": "Protocolo facial",
+            "title": "Medicina Estética Facial",
+            "desc": "Diagnóstico facial médico, harmonização, toxina botulínica e bioestimuladores com resultados naturais.",
+            "items": [
+                "Avaliação médica personalizada",
+                "Protocolos seguros e certificados",
+                "Acompanhamento pós-procedimento"
+            ]
+        },
+        "en": {
+            "short": "Facial Aesthetics",
+            "status": "Doctor led",
+            "note": "Facial consult",
+            "title": "Facial Medical Aesthetics",
+            "desc": "Medical facial assessment, harmonization, and biostimulators for natural results.",
+            "items": [
+                "Personalized medical evaluation",
+                "Certified clinical protocols",
+                "Post-procedure follow-up"
+            ]
+        }
+    },
+    {
+        "value": "pediatrics",
+        "num": "02",
+        "priceAoa": 45000,
+        "isFrom": true,
+        "img": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=84",
+        "pt": {
+            "short": "Bloco Cirúrgico",
+            "status": "Consulta pré-op",
+            "note": "Cirurgia plástica",
+            "title": "Avaliação Cirúrgica & Bloco",
+            "desc": "Consulta pré-operatória especializada em cirurgia plástica e procedimentos em bloco cirúrgico equipado.",
+            "items": [
+                "Bloco cirúrgico próprio no Maculusso",
+                "Equipa médica experiente",
+                "Segurança e privacidade total"
+            ]
+        },
+        "en": {
+            "short": "Surgical Suite",
+            "status": "Pre-op consult",
+            "note": "Plastic surgery",
+            "title": "Surgical Consultation & Suite",
+            "desc": "Specialized pre-op plastic surgery evaluation and procedures in an equipped surgical suite.",
+            "items": [
+                "On-site surgical suite",
+                "Experienced surgical team",
+                "Full safety & privacy"
+            ]
+        }
+    },
+    {
+        "value": "cardiology",
+        "num": "03",
+        "priceAoa": 25000,
+        "isFrom": false,
+        "img": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=84",
+        "pt": {
+            "short": "Laser Médico",
+            "status": "Alta precisão",
+            "note": "Dermatologia",
+            "title": "Dermatologia & Laser Médico",
+            "desc": "Tratamento de manchas, rejuvenescimento a laser, acne e cuidados avançados para saúde da pele.",
+            "items": [
+                "Tecnologia laser de precisão",
+                "Planos para cada fototipo",
+                "Acompanhamento dermatológico"
+            ]
+        },
+        "en": {
+            "short": "Medical Laser",
+            "status": "High precision",
+            "note": "Dermatology",
+            "title": "Dermatology & Medical Laser",
+            "desc": "Pigmentation care, laser rejuvenation, and advanced dermatological treatments.",
+            "items": [
+                "Precision laser technology",
+                "Tailored skin phototype plans",
+                "Dermatologist oversight"
+            ]
+        }
+    },
+    {
+        "value": "lab",
+        "num": "04",
+        "priceAoa": 12000,
+        "isFrom": true,
+        "img": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1000&q=84",
+        "pt": {
+            "short": "Laboratório",
+            "status": "Laudo em 24h",
+            "note": "Exames clínicos",
+            "title": "Laboratório & Exames Clínicos",
+            "desc": "Exames pré-operatórios e análises laboratoriais completas com entrega rápida de relatórios.",
+            "items": [
+                "Exames pré-operatórios no local",
+                "Resultados digitais em 24h",
+                "Atendimento sem filas"
+            ]
+        },
+        "en": {
+            "short": "Laboratory",
+            "status": "24h reports",
+            "note": "Clinical exams",
+            "title": "Laboratory & Clinical Exams",
+            "desc": "Pre-op screenings and full laboratory panels with rapid digital delivery.",
+            "items": [
+                "On-site pre-op screenings",
+                "24h digital results",
+                "Zero waiting queues"
+            ]
+        }
+    }
 ];
 
 const DOCTORS = [

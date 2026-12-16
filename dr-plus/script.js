@@ -7,8 +7,8 @@ const CURRENCIES = {
 
 const TRANSLATIONS = {
     pt: {
-        pageTitle: "Centro Médico Dr. Plus — Medicina & Dentária · Kilamba",
-        "brand.sub": "Medicina & Dentária · Kilamba",
+        pageTitle: "Centro Médico Dr. Plus — Medicina & Estomatologia · Kilamba",
+        "brand.sub": "Medicina & Estomatologia · Kilamba",
         "nav.stats": "Indicadores",
         "nav.spec": "Especialidades",
         "nav.team": "Corpo Clínico",
@@ -16,7 +16,7 @@ const TRANSLATIONS = {
         "header.cta": "Marcar Consulta ↗",
         "header.ctaMobile": "Agendar no WhatsApp",
         "hero.status": "Vagas disponíveis hoje · Kilamba · Rua do Kero",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Cuidado médico</span></span><span class="mask-line"><span class="mask-inner"><em>claro, sereno</em></span></span><span class="mask-line"><span class="mask-inner">e sem espera.</span></span>',
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Saúde &amp; sorriso</span></span><span class="mask-line"><span class="mask-inner"><em>perto de si</em></span></span><span class="mask-line"><span class="mask-inner">no Kilamba.</span></span>',
         "hero.lead": "Consultas com honorários transparentes, ECG e análises clínicas no local, e laudos enviados em PDF em 24 horas — agendamento direto no WhatsApp.",
         "hero.ctaPrimary": "Agendar Consulta →",
         "hero.ctaSecondary": "Explorar Especialidades",
@@ -74,8 +74,8 @@ const TRANSLATIONS = {
         waFee: "Valor estimado",
     },
     en: {
-        pageTitle: "Centro Médico Dr. Plus — Medical & Dental · Kilamba",
-        "brand.sub": "Medical & Dental · Kilamba",
+        pageTitle: "Centro Médico Dr. Plus — Medical & Dental Center · Kilamba",
+        "brand.sub": "Medical & Dental Center · Kilamba",
         "nav.stats": "Metrics",
         "nav.spec": "Specialties",
         "nav.team": "Doctors",
@@ -143,10 +143,130 @@ const TRANSLATIONS = {
 };
 
 const SPECIALTIES = [
-    { value: "general", num: "01", priceAoa: 15000, img: "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=82", pt: { short: "Clínica Geral", status: "Vagas hoje", note: "Consulta completa", title: "Clínica Geral & Família", desc: "Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo.", items: ["Avaliação clínica completa e sinais vitais", "Prescrição digital e pedido de exames", "Acompanhamento de resultados via WhatsApp"] }, en: { short: "General Care", status: "Slots today", note: "Full visit", title: "General & Family Care", desc: "Preventive checkups, attentive diagnosis, prescriptions, and ongoing family care.", items: ["Comprehensive clinical & vitals assessment", "Digital prescriptions & lab referrals", "Follow-up result review via WhatsApp"] } },
-    { value: "pediatrics", num: "02", priceAoa: 18000, img: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1000&q=82", pt: { short: "Pediatria", status: "Atendimento suave", note: "Consulta pediátrica", title: "Pediatria Dedicada", desc: "Cuidado especializado para bebés, crianças e adolescentes num ambiente tranquilo.", items: ["Consultório acolhedor preparado para crianças", "Plano de crescimento e vacinação atualizado", "Apoio direto aos pais pós-consulta"] }, en: { short: "Pediatrics", status: "Gentle care", note: "Pediatric visit", title: "Dedicated Pediatrics", desc: "Specialized care for infants, children, and teens in a warm, calm setting.", items: ["Calm, child-friendly consultation room", "Growth tracking & immunization guidance", "Direct post-visit parent support"] } },
-    { value: "cardiology", num: "03", priceAoa: 28000, img: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1000&q=82", pt: { short: "Cardiologia", status: "ECG incluído", note: "Consulta + ECG", title: "Cardiologia Moderna", desc: "Avaliação do coração, controlo da pressão arterial e diagnóstico preciso no local.", items: ["Eletrocardiograma (ECG) realizado na hora", "Avaliação de hipertensão e risco cardiovascular", "Relatório médico pronto no mesmo dia"] }, en: { short: "Cardiology", status: "ECG included", note: "Visit + ECG", title: "Modern Cardiology", desc: "Heart health evaluation, blood pressure care, and accurate on-site ECG.", items: ["On-site 12-lead ECG included", "Hypertension & preventive heart screening", "Same-day clinical summary report"] } },
-    { value: "lab", num: "04", priceAoa: 8000, isFrom: true, img: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=82", pt: { short: "Laboratório", status: "Laudo em 24h", note: "Análises clínicas", title: "Laboratório Próprio", desc: "Exames de rotina e testes rápidos com envio seguro dos resultados em PDF.", items: ["Colheita rápida e sem filas de manhã", "Hemograma, perfil lipídico, glicemia e mais", "Envio confidencial em PDF pelo WhatsApp/Email"] }, en: { short: "24h Lab", status: "24h PDF reports", note: "Lab panels", title: "On-Site Laboratory", desc: "Routine blood panels and rapid tests with secure digital PDF delivery.", items: ["Fast morning sample collection, zero queues", "Full blood panels, lipids, glucose & rapid tests", "Confidential PDF report via WhatsApp/Email"] } },
+    {
+        "value": "general",
+        "num": "01",
+        "priceAoa": 15000,
+        "isFrom": false,
+        "img": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=84",
+        "pt": {
+            "short": "Estomatologia",
+            "status": "Vagas hoje",
+            "note": "Avaliação dentária",
+            "title": "Estomatologia & Dentária",
+            "desc": "Avaliação dentária completa, destartarização, restaurações e estética do sorriso com equipamentos modernos.",
+            "items": [
+                "Limpeza e destartarização ultrassónica",
+                "Plano de tratamento transparente",
+                "Atendimento adulto e infantil"
+            ]
+        },
+        "en": {
+            "short": "Dental Care",
+            "status": "Slots today",
+            "note": "Dental visit",
+            "title": "Dental & Stomatology",
+            "desc": "Full dental checkup, scaling, restorations, and smile care with modern equipment.",
+            "items": [
+                "Ultrasonic dental cleaning",
+                "Transparent treatment plan",
+                "Adult & pediatric care"
+            ]
+        }
+    },
+    {
+        "value": "pediatrics",
+        "num": "02",
+        "priceAoa": 14000,
+        "isFrom": false,
+        "img": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=84",
+        "pt": {
+            "short": "Medicina Geral",
+            "status": "Sem espera",
+            "note": "Consulta familiar",
+            "title": "Medicina Geral & Familiar",
+            "desc": "Consultas médicas de rotina, acompanhamento crónico e avaliação preventiva para toda a família no Kilamba.",
+            "items": [
+                "Check-up clínico completo",
+                "Receituário e orientação clara",
+                "Agendamento no mesmo dia"
+            ]
+        },
+        "en": {
+            "short": "General Care",
+            "status": "Zero wait",
+            "note": "Family visit",
+            "title": "General & Family Medicine",
+            "desc": "Routine medical consultations, chronic care, and preventive checkups for the whole family.",
+            "items": [
+                "Full clinical checkup",
+                "Clear prescription & guidance",
+                "Same-day scheduling"
+            ]
+        }
+    },
+    {
+        "value": "cardiology",
+        "num": "03",
+        "priceAoa": 18000,
+        "isFrom": false,
+        "img": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=84",
+        "pt": {
+            "short": "Pediatria",
+            "status": "Atendimento suave",
+            "note": "Saúde infantil",
+            "title": "Pediatria & Saúde Infantil",
+            "desc": "Acompanhamento de crescimento, nutrição infantil e consultas rápidas para tranquilidade dos pais.",
+            "items": [
+                "Ambiente calmo para crianças",
+                "Acompanhamento preventivo",
+                "Contacto direto com a receção"
+            ]
+        },
+        "en": {
+            "short": "Pediatrics",
+            "status": "Gentle care",
+            "note": "Pediatric visit",
+            "title": "Pediatrics & Child Health",
+            "desc": "Growth monitoring, nutrition, and attentive consultations for parents' peace of mind.",
+            "items": [
+                "Calm child-friendly space",
+                "Preventive follow-up",
+                "Direct reception support"
+            ]
+        }
+    },
+    {
+        "value": "lab",
+        "num": "04",
+        "priceAoa": 8000,
+        "isFrom": true,
+        "img": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1000&q=84",
+        "pt": {
+            "short": "Análises",
+            "status": "Laudo em 24h",
+            "note": "Exames rápidos",
+            "title": "Análises & Exames Rápidos",
+            "desc": "Colheitas laboratoriais e exames essenciais com entrega rápida de resultados para diagnóstico ágil.",
+            "items": [
+                "Colheita cómoda e rápida",
+                "Resultados digitais em 24h",
+                "Apoio integrado com os médicos"
+            ]
+        },
+        "en": {
+            "short": "Lab Tests",
+            "status": "24h reports",
+            "note": "Diagnostics",
+            "title": "Lab Tests & Diagnostics",
+            "desc": "Fast lab sampling and essential diagnostic exams with quick digital reporting.",
+            "items": [
+                "Quick comfortable sampling",
+                "Digital results in 24h",
+                "Integrated doctor review"
+            ]
+        }
+    }
 ];
 
 const DOCTORS = [

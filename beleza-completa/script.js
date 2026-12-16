@@ -7,7 +7,7 @@ const CURRENCIES = {
 
 const TRANSLATIONS = {
     pt: {
-        pageTitle: "Beleza Completa Braga — Cabeleireiro & Estética · Braga",
+        pageTitle: "Beleza Completa Cabeleireiro — Cabeleireiro & Estética · Braga",
         "brand.sub": "Cabeleireiro & Estética · Braga",
         "nav.menu": "Tratamentos",
         "nav.team": "Artistas",
@@ -17,19 +17,19 @@ const TRANSLATIONS = {
         "header.ctaMobile": "Reservar no WhatsApp",
         "hero.issue": "EDIÇÃO 2026 · BRAGA · R. JOSÉ ANTÓNIO CRUZ 249",
         "hero.hours": "TER–SÁB · 08H30–20H00 · HORA MARCADA",
-        "hero.kicker": "HAUTE COIFFURE · MAKEUP · NAIL BAR",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Beleza editorial,</span></span><span class="mask-line"><span class="mask-inner"><em>leveza em seda.</em></span></span>',
-        "hero.lead": "Um refúgio luminoso para cabelo sedoso, maquilhagem de alta fixação e manicure escultural — monta o teu pacote VIP e confirma em segundos no WhatsApp.",
+        "hero.kicker": "CABELEIREIRO & ESTÉTICA · BRAGA",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Cabelo, balayage</span></span><span class="mask-line"><span class="mask-inner"><em>e estética completa</em> em Braga.</span></span>',
+        "hero.lead": "Corte de mulher, balayage, coloração, tranças e cuidados de estética na Rua José António Cruz, Braga — seleciona os teus serviços e marca no WhatsApp.",
         "hero.ctaPrimary": "Montar Pacote VIP",
         "hero.ctaSecondary": "Reservar Hora →",
-        "trip.c1": "01 · Brushing & Gloss",
-        "trip.c2": "02 · Maquilhagem Editorial",
-        "trip.c3": "03 · Nail Bar & Spa",
+        "trip.c1": "01 · Corte de Mulher & Brushing",
+        "trip.c2": "02 · Balayage & Iluminação",
+        "trip.c3": "03 · Coloração & Brilho Profundo",
         "menu.eyebrow": "Carta de Beleza · Monte o seu Pacote",
         "menu.title": "Combina os teus rituais,<br><em>o valor atualiza com suavidade.</em>",
         "cat.all": "Todos",
-        "cat.hair": "Cabelo & Spa",
-        "cat.beauty": "Make, Unhas & Noivas",
+        "cat.hair": "Cabelo & Cor",
+        "cat.beauty": "Tranças & Estética",
         "summary.cta": "Confirmar Pacote →",
         "team.eyebrow": "Direção Artística",
         "team.title": "As mãos por trás da <em>nossa assinatura.</em>",
@@ -66,7 +66,7 @@ const TRANSLATIONS = {
         errName: "Indica o teu nome para confirmar a reserva.",
         errEmpty: "Seleciona pelo menos 1 tratamento na carta acima.",
         okWa: "A abrir o WhatsApp com o teu pacote pronto...",
-        waHead: "Olá Beleza Completa Braga! Gostaria de confirmar esta reserva:",
+        waHead: "Olá Beleza Completa Cabeleireiro! Gostaria de confirmar esta reserva:",
         waName: "Cliente",
         waArtist: "Especialista",
         waWhen: "Horário",
@@ -74,7 +74,7 @@ const TRANSLATIONS = {
         waTotal: "Total estimado",
     },
     en: {
-        pageTitle: "Beleza Completa Braga — Hair & Aesthetics · Braga",
+        pageTitle: "Beleza Completa Cabeleireiro — Hair & Aesthetics · Braga",
         "brand.sub": "Hair & Aesthetics · Braga",
         "nav.menu": "Treatments",
         "nav.team": "Artists",
@@ -84,18 +84,18 @@ const TRANSLATIONS = {
         "header.ctaMobile": "Reserve on WhatsApp",
         "hero.issue": "2026 EDITION · BRAGA · R. JOSÉ ANTÓNIO CRUZ 249",
         "hero.hours": "TUE–SAT · 08:30–20:00 · BY APPOINTMENT",
-        "hero.kicker": "HAUTE COIFFURE · MAKEUP · NAIL BAR",
+        "hero.kicker": "CABELEIREIRO & ESTÉTICA · BRAGA",
         "hero.title": '<span class="mask-line"><span class="mask-inner">Editorial beauty,</span></span><span class="mask-line"><span class="mask-inner"><em>rendered in silk.</em></span></span>',
         "hero.lead": "A serene sanctuary for luminous blowouts, long-wear makeup, and sculptural nails — build your custom VIP package and confirm in seconds on WhatsApp.",
         "hero.ctaPrimary": "Build VIP Package",
         "hero.ctaSecondary": "Reserve Slot →",
         "trip.c1": "01 · Blowout & Gloss",
         "trip.c2": "02 · Editorial Makeup",
-        "trip.c3": "03 · Nail Bar & Spa",
+        "trip.c3": "03 · Coloração & Brilho Profundo",
         "menu.eyebrow": "Beauty Menu · Custom Package",
         "menu.title": "Combine your rituals,<br><em>watch your total update live.</em>",
         "cat.all": "All",
-        "cat.hair": "Hair & Spa",
+        "cat.hair": "Hair & Color",
         "cat.beauty": "Makeup, Nails & Bridal",
         "summary.cta": "Confirm Package →",
         "team.eyebrow": "Artistic Direction",
@@ -133,7 +133,7 @@ const TRANSLATIONS = {
         errName: "Please enter your name to confirm your reservation.",
         errEmpty: "Select at least 1 treatment from the menu above.",
         okWa: "Opening WhatsApp with your package ready...",
-        waHead: "Hi Beleza Completa Braga! I would like to confirm this reservation:",
+        waHead: "Hi Beleza Completa Cabeleireiro! I would like to confirm this reservation:",
         waName: "Client",
         waArtist: "Specialist",
         waWhen: "Slot",
@@ -143,12 +143,102 @@ const TRANSLATIONS = {
 };
 
 const TREATMENTS = [
-    { id: "brushing", num: "01", cat: "hair", priceAoa: 18000, dur: "60 min", img: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=400&q=75", pt: { name: "Brushing & Gloss Capilar", desc: "Lavagem nutritiva, selagem térmica e ondas naturais com brilho espelhado." }, en: { name: "Blowout & Hair Gloss", desc: "Nourishing wash, thermal seal, and silky waves with mirror shine." } },
-    { id: "make-soft", num: "02", cat: "beauty", priceAoa: 28000, dur: "75 min", img: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=400&q=75", pt: { name: "Maquilhagem Editorial", desc: "Preparação de pele luminosa, pestanas naturais e fixação 16 horas." }, en: { name: "Editorial Makeup", desc: "Luminous skin prep, natural lashes, and 16-hour gala wear." } },
-    { id: "gel", num: "03", cat: "beauty", priceAoa: 12000, dur: "60 min", img: "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=75", pt: { name: "Manicure Gel Premium", desc: "Cuticulagem russa suave, nivelamento fino e esmaltação neutra ou francesa." }, en: { name: "Premium Gel Manicure", desc: "Gentle cuticle care, ultra-thin apex, and neutral or French polish." } },
-    { id: "spa-capilar", num: "04", cat: "hair", priceAoa: 22000, dur: "75 min", img: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=400&q=75", pt: { name: "Ritual Spa Capilar", desc: "Detox do couro cabeludo, vapor botânico e reconstrução lipídica." }, en: { name: "Botanical Hair Spa", desc: "Scalp detox, botanical steam mist, and deep lipid reconstruction." } },
-    { id: "brows", num: "05", cat: "beauty", priceAoa: 9500, dur: "40 min", img: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=75", pt: { name: "Brow Lamination & Design", desc: "Alinhamento orgânico dos fios com nutrição de queratina." }, en: { name: "Brow Lamination & Sculpt", desc: "Organic brow lifting with keratin conditioning." } },
-    { id: "bridal", num: "06", cat: "beauty", priceAoa: 85000, dur: "180 min", img: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=400&q=75", pt: { name: "Pacote Noiva & Gala VIP", desc: "Penteado de assinatura + maquilhagem editorial + manicure + cabine privada." }, en: { name: "Bridal & Gala VIP Suite", desc: "Signature updo + editorial makeup + gel manicure + private suite." } },
+    {
+        "id": "corte",
+        "cat": "hair",
+        "num": "01",
+        "priceAoa": 28000,
+        "dur": "50 min",
+        "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Corte de Mulher & Brushing",
+            "desc": "Diagnóstico capilar, corte personalizado e brushing com movimento natural."
+        },
+        "en": {
+            "name": "Women's Cut & Blowout",
+            "desc": "Tailored haircut with nourishing wash and glossy blowout."
+        }
+    },
+    {
+        "id": "balayage",
+        "cat": "hair",
+        "num": "02",
+        "priceAoa": 75000,
+        "dur": "150 min",
+        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Balayage & Iluminação",
+            "desc": "Transição luminosa suave com proteção da fibra capilar e matização."
+        },
+        "en": {
+            "name": "Signature Balayage",
+            "desc": "Seamless sunlit dimension with bond protection and gloss."
+        }
+    },
+    {
+        "id": "coloracao",
+        "cat": "hair",
+        "num": "03",
+        "priceAoa": 45000,
+        "dur": "90 min",
+        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Coloração & Brilho Profundo",
+            "desc": "Cobertura uniforme e nutrição pós-cor para brilho duradouro."
+        },
+        "en": {
+            "name": "Color & Deep Gloss",
+            "desc": "Rich even coverage with post-color nourishing treatment."
+        }
+    },
+    {
+        "id": "trancas",
+        "cat": "beauty",
+        "num": "04",
+        "priceAoa": 40000,
+        "dur": "110 min",
+        "img": "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Tranças & Penteados",
+            "desc": "Tranças modernas ou penteados de cerimónia com acabamento impecável."
+        },
+        "en": {
+            "name": "Braids & Event Styling",
+            "desc": "Modern braids or event updos with refined finish."
+        }
+    },
+    {
+        "id": "estetica",
+        "cat": "beauty",
+        "num": "05",
+        "priceAoa": 34000,
+        "dur": "60 min",
+        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Estética Facial & Cuidados",
+            "desc": "Limpeza e hidratação facial para pele luminosa e cuidada."
+        },
+        "en": {
+            "name": "Facial Aesthetics",
+            "desc": "Purifying and hydrating facial for fresh radiant skin."
+        }
+    },
+    {
+        "id": "unhas",
+        "cat": "beauty",
+        "num": "06",
+        "priceAoa": 25000,
+        "dur": "50 min",
+        "img": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Manicure & Verniz Gel",
+            "desc": "Mãos cuidadas e elegantes para completar o teu visual em Braga."
+        },
+        "en": {
+            "name": "Manicure & Gel Polish",
+            "desc": "Polished, long-wearing manicure to finish your look."
+        }
+    }
 ];
 
 const ARTISTS = [
@@ -161,7 +251,7 @@ const params = new URLSearchParams(window.location.search);
 let currentLang = params.get("lang") === "en" ? "en" : "pt";
 let currentCur = CURRENCIES[params.get("cur")?.toUpperCase()] ? params.get("cur").toUpperCase() : "EUR";
 let activeCat = "all";
-let selectedIds = new Set(["brushing"]);
+let selectedIds = new Set(["corte"]);
 let pickedArtist = "";
 let hasInitializedLang = false;
 

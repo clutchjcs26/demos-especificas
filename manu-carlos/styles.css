@@ -1,14 +1,14 @@
 :root {
-    --silk: #f8f3ec;
-    --silk-alt: #f0e8dd;
-    --velvet: #26121a;
+    --silk: #faf5f2;
+    --silk-alt: #f1e5de;
+    --velvet: #2b1915;
     --ink-dark: #1d1414;
     --ink-muted: #685a59;
     --ink-light: #faf5ef;
     --hairline-dark: rgba(29, 20, 20, 0.14);
     --hairline-light: rgba(250, 245, 239, 0.18);
-    --accent: #e8a998;
-    --accent-dark: #8c3f4d;
+    --accent: #d08c70;
+    --accent-dark: #96533a;
     --whatsapp: #25d366;
     --whatsapp-hover: #35e376;
     --whatsapp-ink: #04150b;

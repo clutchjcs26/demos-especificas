@@ -7,29 +7,29 @@ const CURRENCIES = {
 
 const TRANSLATIONS = {
     pt: {
-        pageTitle: "Sasha Beauty Lab — Beauty Lab & Cabeleireiro · Belas",
-        "brand.sub": "Beauty Lab & Cabeleireiro · Belas",
+        pageTitle: "Sasha Beauty Lab — Beauty Lab & Salão · Belas",
+        "brand.sub": "Beauty Lab & Salão · Belas",
         "nav.menu": "Tratamentos",
         "nav.team": "Artistas",
         "nav.studio": "O Atelier",
         "nav.book": "Reservar",
         "header.cta": "Reservar ↗",
         "header.ctaMobile": "Reservar no WhatsApp",
-        "hero.issue": "EDIÇÃO 2026 · BELAS · RUA DO HÍPICUS",
+        "hero.issue": "EDIÇÃO 2026 · BELAS · RUA DO HÍPICUS (HOTEL SUNSIL)",
         "hero.hours": "TER–SÁB · 08H30–20H00 · HORA MARCADA",
-        "hero.kicker": "HAUTE COIFFURE · MAKEUP · NAIL BAR",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Beleza editorial,</span></span><span class="mask-line"><span class="mask-inner"><em>leveza em seda.</em></span></span>',
-        "hero.lead": "Um refúgio luminoso para cabelo sedoso, maquilhagem de alta fixação e manicure escultural — monta o teu pacote VIP e confirma em segundos no WhatsApp.",
+        "hero.kicker": "BEAUTY LAB & SALÃO · BELAS",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">O teu laboratório</span></span><span class="mask-line"><span class="mask-inner"><em>de cabelo, unhas</em> e beleza.</span></span>',
+        "hero.lead": "Cabeleireiro, tranças, manicure em gel, pedicure spa e estética facial no Hotel Sunsil (Belas) — seleciona os serviços e reserva no WhatsApp.",
         "hero.ctaPrimary": "Montar Pacote VIP",
         "hero.ctaSecondary": "Reservar Hora →",
-        "trip.c1": "01 · Brushing & Gloss",
-        "trip.c2": "02 · Maquilhagem Editorial",
-        "trip.c3": "03 · Nail Bar & Spa",
+        "trip.c1": "01 · Brushing & Hidratação Capilar",
+        "trip.c2": "02 · Tranças & Penteados de Assinatura",
+        "trip.c3": "03 · Manicure em Gel & Nail Art",
         "menu.eyebrow": "Carta de Beleza · Monte o seu Pacote",
         "menu.title": "Combina os teus rituais,<br><em>o valor atualiza com suavidade.</em>",
         "cat.all": "Todos",
-        "cat.hair": "Cabelo & Spa",
-        "cat.beauty": "Make, Unhas & Noivas",
+        "cat.hair": "Cabelo & Penteados",
+        "cat.beauty": "Unhas & Estética",
         "summary.cta": "Confirmar Pacote →",
         "team.eyebrow": "Direção Artística",
         "team.title": "As mãos por trás da <em>nossa assinatura.</em>",
@@ -82,20 +82,20 @@ const TRANSLATIONS = {
         "nav.book": "Reserve",
         "header.cta": "Reserve ↗",
         "header.ctaMobile": "Reserve on WhatsApp",
-        "hero.issue": "2026 EDITION · BELAS · RUA DO HÍPICUS",
+        "hero.issue": "2026 EDITION · BELAS · RUA DO HÍPICUS (HOTEL SUNSIL)",
         "hero.hours": "TUE–SAT · 08:30–20:00 · BY APPOINTMENT",
-        "hero.kicker": "HAUTE COIFFURE · MAKEUP · NAIL BAR",
+        "hero.kicker": "BEAUTY LAB & SALÃO · BELAS",
         "hero.title": '<span class="mask-line"><span class="mask-inner">Editorial beauty,</span></span><span class="mask-line"><span class="mask-inner"><em>rendered in silk.</em></span></span>',
         "hero.lead": "A serene sanctuary for luminous blowouts, long-wear makeup, and sculptural nails — build your custom VIP package and confirm in seconds on WhatsApp.",
         "hero.ctaPrimary": "Build VIP Package",
         "hero.ctaSecondary": "Reserve Slot →",
         "trip.c1": "01 · Blowout & Gloss",
         "trip.c2": "02 · Editorial Makeup",
-        "trip.c3": "03 · Nail Bar & Spa",
+        "trip.c3": "03 · Manicure em Gel & Nail Art",
         "menu.eyebrow": "Beauty Menu · Custom Package",
         "menu.title": "Combine your rituals,<br><em>watch your total update live.</em>",
         "cat.all": "All",
-        "cat.hair": "Hair & Spa",
+        "cat.hair": "Hair & Styling",
         "cat.beauty": "Makeup, Nails & Bridal",
         "summary.cta": "Confirm Package →",
         "team.eyebrow": "Artistic Direction",
@@ -143,12 +143,102 @@ const TRANSLATIONS = {
 };
 
 const TREATMENTS = [
-    { id: "brushing", num: "01", cat: "hair", priceAoa: 18000, dur: "60 min", img: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=400&q=75", pt: { name: "Brushing & Gloss Capilar", desc: "Lavagem nutritiva, selagem térmica e ondas naturais com brilho espelhado." }, en: { name: "Blowout & Hair Gloss", desc: "Nourishing wash, thermal seal, and silky waves with mirror shine." } },
-    { id: "make-soft", num: "02", cat: "beauty", priceAoa: 28000, dur: "75 min", img: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=400&q=75", pt: { name: "Maquilhagem Editorial", desc: "Preparação de pele luminosa, pestanas naturais e fixação 16 horas." }, en: { name: "Editorial Makeup", desc: "Luminous skin prep, natural lashes, and 16-hour gala wear." } },
-    { id: "gel", num: "03", cat: "beauty", priceAoa: 12000, dur: "60 min", img: "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=75", pt: { name: "Manicure Gel Premium", desc: "Cuticulagem russa suave, nivelamento fino e esmaltação neutra ou francesa." }, en: { name: "Premium Gel Manicure", desc: "Gentle cuticle care, ultra-thin apex, and neutral or French polish." } },
-    { id: "spa-capilar", num: "04", cat: "hair", priceAoa: 22000, dur: "75 min", img: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=400&q=75", pt: { name: "Ritual Spa Capilar", desc: "Detox do couro cabeludo, vapor botânico e reconstrução lipídica." }, en: { name: "Botanical Hair Spa", desc: "Scalp detox, botanical steam mist, and deep lipid reconstruction." } },
-    { id: "brows", num: "05", cat: "beauty", priceAoa: 9500, dur: "40 min", img: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=75", pt: { name: "Brow Lamination & Design", desc: "Alinhamento orgânico dos fios com nutrição de queratina." }, en: { name: "Brow Lamination & Sculpt", desc: "Organic brow lifting with keratin conditioning." } },
-    { id: "bridal", num: "06", cat: "beauty", priceAoa: 85000, dur: "180 min", img: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=400&q=75", pt: { name: "Pacote Noiva & Gala VIP", desc: "Penteado de assinatura + maquilhagem editorial + manicure + cabine privada." }, en: { name: "Bridal & Gala VIP Suite", desc: "Signature updo + editorial makeup + gel manicure + private suite." } },
+    {
+        "id": "brushing",
+        "cat": "hair",
+        "num": "01",
+        "priceAoa": 18000,
+        "dur": "50 min",
+        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Brushing & Hidratação Capilar",
+            "desc": "Lavagem nutritiva, hidratação profunda e escova com brilho duradouro."
+        },
+        "en": {
+            "name": "Blowout & Deep Hydration",
+            "desc": "Nourishing wash, deep mask, and glossy long-lasting blowout."
+        }
+    },
+    {
+        "id": "trancas",
+        "cat": "hair",
+        "num": "02",
+        "priceAoa": 25000,
+        "dur": "120 min",
+        "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Tranças & Penteados de Assinatura",
+            "desc": "Acabamento leve, simétrico e cuidadoso para proteger o cabelo natural."
+        },
+        "en": {
+            "name": "Signature Braids & Styling",
+            "desc": "Lightweight, symmetrical braiding protecting natural hair."
+        }
+    },
+    {
+        "id": "manicure",
+        "cat": "beauty",
+        "num": "03",
+        "priceAoa": 14000,
+        "dur": "60 min",
+        "img": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Manicure em Gel & Nail Art",
+            "desc": "Alongamento ou banho de gel com cuticulagem russa e brilho espelhado."
+        },
+        "en": {
+            "name": "Gel Manicure & Nail Art",
+            "desc": "Builder gel finish with clean cuticle work and mirror shine."
+        }
+    },
+    {
+        "id": "pedicure",
+        "cat": "beauty",
+        "num": "04",
+        "priceAoa": 15000,
+        "dur": "50 min",
+        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Pedicure Spa & Esfoliação",
+            "desc": "Cuidado completo dos pés com esfoliação aromática e verniz gel."
+        },
+        "en": {
+            "name": "Spa Pedicure & Scrub",
+            "desc": "Complete foot spa with aromatic exfoliation and gel polish."
+        }
+    },
+    {
+        "id": "make",
+        "cat": "beauty",
+        "num": "05",
+        "priceAoa": 28000,
+        "dur": "65 min",
+        "img": "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Maquilhagem Social & Eventos",
+            "desc": "Pele luminosa e acabamento à prova de calor para festas, jantares e sessões."
+        },
+        "en": {
+            "name": "Event & Editorial Makeup",
+            "desc": "Luminous heat-proof glam tailored for events and shoots."
+        }
+    },
+    {
+        "id": "combo",
+        "cat": "hair",
+        "num": "06",
+        "priceAoa": 45000,
+        "dur": "120 min",
+        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Pack Sasha Beauty VIP",
+            "desc": "Brushing + Manicure Gel + Maquilhagem Social numa única marcação."
+        },
+        "en": {
+            "name": "Sasha Beauty VIP Pack",
+            "desc": "Blowout + Gel Manicure + Event Makeup in one seamless visit."
+        }
+    }
 ];
 
 const ARTISTS = [

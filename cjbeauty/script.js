@@ -15,21 +15,21 @@ const TRANSLATIONS = {
         "nav.book": "Reservar",
         "header.cta": "Reservar ↗",
         "header.ctaMobile": "Reservar no WhatsApp",
-        "hero.issue": "EDIÇÃO 2026 · MAIANGA & SHOPPING FORTALEZA",
+        "hero.issue": "EDIÇÃO 2026 · MAIANGA · SHOPPING FORTALEZA · BENFICA",
         "hero.hours": "TER–SÁB · 08H30–20H00 · HORA MARCADA",
-        "hero.kicker": "HAUTE COIFFURE · MAKEUP · NAIL BAR",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Beleza editorial,</span></span><span class="mask-line"><span class="mask-inner"><em>leveza em seda.</em></span></span>',
-        "hero.lead": "Um refúgio luminoso para cabelo sedoso, maquilhagem de alta fixação e manicure escultural — monta o teu pacote VIP e confirma em segundos no WhatsApp.",
+        "hero.kicker": "LASH, BROWS & ESTÉTICA · LUANDA",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Pestanas &amp; sobrancelhas</span></span><span class="mask-line"><span class="mask-inner"><em>com precisão natural</em> em Luanda.</span></span>',
+        "hero.lead": "Especialistas em extensão de pestanas naturalistas, design estratégico de sobrancelhas, brow lamination e estética regenerativa na Maianga, Shopping Fortaleza e Benfica.",
         "hero.ctaPrimary": "Montar Pacote VIP",
         "hero.ctaSecondary": "Reservar Hora →",
-        "trip.c1": "01 · Brushing & Gloss",
-        "trip.c2": "02 · Maquilhagem Editorial",
-        "trip.c3": "03 · Nail Bar & Spa",
+        "trip.c1": "01 · Extensão de Pestanas Naturalista",
+        "trip.c2": "02 · Volume Brasileiro / Volume Suave",
+        "trip.c3": "03 · Lash Lifting & Nutrição",
         "menu.eyebrow": "Carta de Beleza · Monte o seu Pacote",
         "menu.title": "Combina os teus rituais,<br><em>o valor atualiza com suavidade.</em>",
         "cat.all": "Todos",
-        "cat.hair": "Cabelo & Spa",
-        "cat.beauty": "Make, Unhas & Noivas",
+        "cat.hair": "Pestanas (Lash)",
+        "cat.beauty": "Sobrancelhas & Facial",
         "summary.cta": "Confirmar Pacote →",
         "team.eyebrow": "Direção Artística",
         "team.title": "As mãos por trás da <em>nossa assinatura.</em>",
@@ -82,20 +82,20 @@ const TRANSLATIONS = {
         "nav.book": "Reserve",
         "header.cta": "Reserve ↗",
         "header.ctaMobile": "Reserve on WhatsApp",
-        "hero.issue": "2026 EDITION · MAIANGA & SHOPPING FORTALEZA",
+        "hero.issue": "2026 EDITION · MAIANGA · SHOPPING FORTALEZA · BENFICA",
         "hero.hours": "TUE–SAT · 08:30–20:00 · BY APPOINTMENT",
-        "hero.kicker": "HAUTE COIFFURE · MAKEUP · NAIL BAR",
+        "hero.kicker": "LASH, BROWS & ESTÉTICA · LUANDA",
         "hero.title": '<span class="mask-line"><span class="mask-inner">Editorial beauty,</span></span><span class="mask-line"><span class="mask-inner"><em>rendered in silk.</em></span></span>',
         "hero.lead": "A serene sanctuary for luminous blowouts, long-wear makeup, and sculptural nails — build your custom VIP package and confirm in seconds on WhatsApp.",
         "hero.ctaPrimary": "Build VIP Package",
         "hero.ctaSecondary": "Reserve Slot →",
         "trip.c1": "01 · Blowout & Gloss",
         "trip.c2": "02 · Editorial Makeup",
-        "trip.c3": "03 · Nail Bar & Spa",
+        "trip.c3": "03 · Lash Lifting & Nutrição",
         "menu.eyebrow": "Beauty Menu · Custom Package",
         "menu.title": "Combine your rituals,<br><em>watch your total update live.</em>",
         "cat.all": "All",
-        "cat.hair": "Hair & Spa",
+        "cat.hair": "Lashes",
         "cat.beauty": "Makeup, Nails & Bridal",
         "summary.cta": "Confirm Package →",
         "team.eyebrow": "Artistic Direction",
@@ -143,12 +143,102 @@ const TRANSLATIONS = {
 };
 
 const TREATMENTS = [
-    { id: "brushing", num: "01", cat: "hair", priceAoa: 18000, dur: "60 min", img: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=400&q=75", pt: { name: "Brushing & Gloss Capilar", desc: "Lavagem nutritiva, selagem térmica e ondas naturais com brilho espelhado." }, en: { name: "Blowout & Hair Gloss", desc: "Nourishing wash, thermal seal, and silky waves with mirror shine." } },
-    { id: "make-soft", num: "02", cat: "beauty", priceAoa: 28000, dur: "75 min", img: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=400&q=75", pt: { name: "Maquilhagem Editorial", desc: "Preparação de pele luminosa, pestanas naturais e fixação 16 horas." }, en: { name: "Editorial Makeup", desc: "Luminous skin prep, natural lashes, and 16-hour gala wear." } },
-    { id: "gel", num: "03", cat: "beauty", priceAoa: 12000, dur: "60 min", img: "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=75", pt: { name: "Manicure Gel Premium", desc: "Cuticulagem russa suave, nivelamento fino e esmaltação neutra ou francesa." }, en: { name: "Premium Gel Manicure", desc: "Gentle cuticle care, ultra-thin apex, and neutral or French polish." } },
-    { id: "spa-capilar", num: "04", cat: "hair", priceAoa: 22000, dur: "75 min", img: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=400&q=75", pt: { name: "Ritual Spa Capilar", desc: "Detox do couro cabeludo, vapor botânico e reconstrução lipídica." }, en: { name: "Botanical Hair Spa", desc: "Scalp detox, botanical steam mist, and deep lipid reconstruction." } },
-    { id: "brows", num: "05", cat: "beauty", priceAoa: 9500, dur: "40 min", img: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=75", pt: { name: "Brow Lamination & Design", desc: "Alinhamento orgânico dos fios com nutrição de queratina." }, en: { name: "Brow Lamination & Sculpt", desc: "Organic brow lifting with keratin conditioning." } },
-    { id: "bridal", num: "06", cat: "beauty", priceAoa: 85000, dur: "180 min", img: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=400&q=75", pt: { name: "Pacote Noiva & Gala VIP", desc: "Penteado de assinatura + maquilhagem editorial + manicure + cabine privada." }, en: { name: "Bridal & Gala VIP Suite", desc: "Signature updo + editorial makeup + gel manicure + private suite." } },
+    {
+        "id": "lash-nat",
+        "cat": "hair",
+        "num": "01",
+        "priceAoa": 25000,
+        "dur": "90 min",
+        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Extensão de Pestanas Naturalista",
+            "desc": "Aplicação fio-a-fio ultra-leve desenhada para realçar o olhar sem pesar."
+        },
+        "en": {
+            "name": "Naturalistic Lash Extensions",
+            "desc": "Featherweight classic lashes tailored to enhance your natural eye shape."
+        }
+    },
+    {
+        "id": "lash-vol",
+        "cat": "hair",
+        "num": "02",
+        "priceAoa": 32000,
+        "dur": "110 min",
+        "img": "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Volume Brasileiro / Volume Suave",
+            "desc": "Densidade elegante com retenção prolongada e curvatura sob medida."
+        },
+        "en": {
+            "name": "Soft / Brazilian Volume Lashes",
+            "desc": "Refined fullness with long-lasting retention and bespoke curl."
+        }
+    },
+    {
+        "id": "lash-lift",
+        "cat": "hair",
+        "num": "03",
+        "priceAoa": 20000,
+        "dur": "55 min",
+        "img": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Lash Lifting & Nutrição",
+            "desc": "Curvatura natural das tuas próprias pestanas com queratina e tintura profunda."
+        },
+        "en": {
+            "name": "Lash Lifting & Keratin",
+            "desc": "Natural curl lift for your own lashes with keratin boost."
+        }
+    },
+    {
+        "id": "brow-design",
+        "cat": "beauty",
+        "num": "04",
+        "priceAoa": 12000,
+        "dur": "35 min",
+        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Design Estratégico de Sobrancelhas",
+            "desc": "Visagismo e mapeamento milimétrico respeitando a arquitetura natural do rosto."
+        },
+        "en": {
+            "name": "Strategic Brow Architecture",
+            "desc": "Precision visagism mapping respecting your natural facial symmetry."
+        }
+    },
+    {
+        "id": "brow-lam",
+        "cat": "beauty",
+        "num": "05",
+        "priceAoa": 22000,
+        "dur": "50 min",
+        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Brow Lamination & Hidratação",
+            "desc": "Alinhamento impecável com efeito cheio, moderno e nutrido por semanas."
+        },
+        "en": {
+            "name": "Brow Lamination & Conditioning",
+            "desc": "Sleek, lifted fuller brows lasting for weeks."
+        }
+    },
+    {
+        "id": "facial-reg",
+        "cat": "beauty",
+        "num": "06",
+        "priceAoa": 28000,
+        "dur": "60 min",
+        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Estética Facial Regenerativa",
+            "desc": "Protocolo suave de renovação e brilho para complementar o enquadramento do olhar."
+        },
+        "en": {
+            "name": "Regenerative Facial Care",
+            "desc": "Gentle skin renewal protocol for luminous complexion."
+        }
+    }
 ];
 
 const ARTISTS = [
@@ -161,7 +251,7 @@ const params = new URLSearchParams(window.location.search);
 let currentLang = params.get("lang") === "en" ? "en" : "pt";
 let currentCur = CURRENCIES[params.get("cur")?.toUpperCase()] ? params.get("cur").toUpperCase() : "AOA";
 let activeCat = "all";
-let selectedIds = new Set(["brushing"]);
+let selectedIds = new Set(["lash-nat"]);
 let pickedArtist = "";
 let hasInitializedLang = false;
 

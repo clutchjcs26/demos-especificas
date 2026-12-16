@@ -17,19 +17,19 @@ const TRANSLATIONS = {
         "header.ctaMobile": "Reservar no WhatsApp",
         "hero.issue": "EDIÇÃO 2026 · BELAS BUSINESS PARK · TALATONA",
         "hero.hours": "TER–SÁB · 08H30–20H00 · HORA MARCADA",
-        "hero.kicker": "HAUTE COIFFURE · MAKEUP · NAIL BAR",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Beleza editorial,</span></span><span class="mask-line"><span class="mask-inner"><em>leveza em seda.</em></span></span>',
-        "hero.lead": "Um refúgio luminoso para cabelo sedoso, maquilhagem de alta fixação e manicure escultural — monta o teu pacote VIP e confirma em segundos no WhatsApp.",
+        "hero.kicker": "ESTÉTICA MÉDICA & CORPO · TALATONA",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Estética médica,</span></span><span class="mask-line"><span class="mask-inner"><em>ciência e corpo</em> em harmonia.</span></span>',
+        "hero.lead": "Depilação a laser, harmonização facial, micropigmentação e tratamentos corporais de alta precisão no Belas Business Park, Talatona.",
         "hero.ctaPrimary": "Montar Pacote VIP",
         "hero.ctaSecondary": "Reservar Hora →",
-        "trip.c1": "01 · Brushing & Gloss",
-        "trip.c2": "02 · Maquilhagem Editorial",
-        "trip.c3": "03 · Nail Bar & Spa",
+        "trip.c1": "01 · Depilação a Laser Médica",
+        "trip.c2": "02 · Modelação & Radiofrequência Corporal",
+        "trip.c3": "03 · Harmonização Facial & Avaliação",
         "menu.eyebrow": "Carta de Beleza · Monte o seu Pacote",
         "menu.title": "Combina os teus rituais,<br><em>o valor atualiza com suavidade.</em>",
         "cat.all": "Todos",
-        "cat.hair": "Cabelo & Spa",
-        "cat.beauty": "Make, Unhas & Noivas",
+        "cat.hair": "Corpo & Laser",
+        "cat.beauty": "Facial & Harmonização",
         "summary.cta": "Confirmar Pacote →",
         "team.eyebrow": "Direção Artística",
         "team.title": "As mãos por trás da <em>nossa assinatura.</em>",
@@ -74,8 +74,8 @@ const TRANSLATIONS = {
         waTotal: "Total estimado",
     },
     en: {
-        pageTitle: "Karisma Clínica do Corpo — Medical Aesthetics & Spa · Talatona",
-        "brand.sub": "Medical Aesthetics & Spa · Talatona",
+        pageTitle: "Karisma Clínica do Corpo — Medical Aesthetics & Body · Talatona",
+        "brand.sub": "Medical Aesthetics & Body · Talatona",
         "nav.menu": "Treatments",
         "nav.team": "Artists",
         "nav.studio": "The Atelier",
@@ -84,18 +84,18 @@ const TRANSLATIONS = {
         "header.ctaMobile": "Reserve on WhatsApp",
         "hero.issue": "2026 EDITION · BELAS BUSINESS PARK · TALATONA",
         "hero.hours": "TUE–SAT · 08:30–20:00 · BY APPOINTMENT",
-        "hero.kicker": "HAUTE COIFFURE · MAKEUP · NAIL BAR",
+        "hero.kicker": "ESTÉTICA MÉDICA & CORPO · TALATONA",
         "hero.title": '<span class="mask-line"><span class="mask-inner">Editorial beauty,</span></span><span class="mask-line"><span class="mask-inner"><em>rendered in silk.</em></span></span>',
         "hero.lead": "A serene sanctuary for luminous blowouts, long-wear makeup, and sculptural nails — build your custom VIP package and confirm in seconds on WhatsApp.",
         "hero.ctaPrimary": "Build VIP Package",
         "hero.ctaSecondary": "Reserve Slot →",
         "trip.c1": "01 · Blowout & Gloss",
         "trip.c2": "02 · Editorial Makeup",
-        "trip.c3": "03 · Nail Bar & Spa",
+        "trip.c3": "03 · Harmonização Facial & Avaliação",
         "menu.eyebrow": "Beauty Menu · Custom Package",
         "menu.title": "Combine your rituals,<br><em>watch your total update live.</em>",
         "cat.all": "All",
-        "cat.hair": "Hair & Spa",
+        "cat.hair": "Body & Laser",
         "cat.beauty": "Makeup, Nails & Bridal",
         "summary.cta": "Confirm Package →",
         "team.eyebrow": "Artistic Direction",
@@ -143,12 +143,102 @@ const TRANSLATIONS = {
 };
 
 const TREATMENTS = [
-    { id: "brushing", num: "01", cat: "hair", priceAoa: 18000, dur: "60 min", img: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=400&q=75", pt: { name: "Brushing & Gloss Capilar", desc: "Lavagem nutritiva, selagem térmica e ondas naturais com brilho espelhado." }, en: { name: "Blowout & Hair Gloss", desc: "Nourishing wash, thermal seal, and silky waves with mirror shine." } },
-    { id: "make-soft", num: "02", cat: "beauty", priceAoa: 28000, dur: "75 min", img: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=400&q=75", pt: { name: "Maquilhagem Editorial", desc: "Preparação de pele luminosa, pestanas naturais e fixação 16 horas." }, en: { name: "Editorial Makeup", desc: "Luminous skin prep, natural lashes, and 16-hour gala wear." } },
-    { id: "gel", num: "03", cat: "beauty", priceAoa: 12000, dur: "60 min", img: "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=400&q=75", pt: { name: "Manicure Gel Premium", desc: "Cuticulagem russa suave, nivelamento fino e esmaltação neutra ou francesa." }, en: { name: "Premium Gel Manicure", desc: "Gentle cuticle care, ultra-thin apex, and neutral or French polish." } },
-    { id: "spa-capilar", num: "04", cat: "hair", priceAoa: 22000, dur: "75 min", img: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=400&q=75", pt: { name: "Ritual Spa Capilar", desc: "Detox do couro cabeludo, vapor botânico e reconstrução lipídica." }, en: { name: "Botanical Hair Spa", desc: "Scalp detox, botanical steam mist, and deep lipid reconstruction." } },
-    { id: "brows", num: "05", cat: "beauty", priceAoa: 9500, dur: "40 min", img: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=75", pt: { name: "Brow Lamination & Design", desc: "Alinhamento orgânico dos fios com nutrição de queratina." }, en: { name: "Brow Lamination & Sculpt", desc: "Organic brow lifting with keratin conditioning." } },
-    { id: "bridal", num: "06", cat: "beauty", priceAoa: 85000, dur: "180 min", img: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=400&q=75", pt: { name: "Pacote Noiva & Gala VIP", desc: "Penteado de assinatura + maquilhagem editorial + manicure + cabine privada." }, en: { name: "Bridal & Gala VIP Suite", desc: "Signature updo + editorial makeup + gel manicure + private suite." } },
+    {
+        "id": "laser",
+        "cat": "hair",
+        "num": "01",
+        "priceAoa": 35000,
+        "dur": "45 min",
+        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Depilação a Laser Médica",
+            "desc": "Sessão segura e confortável com tecnologia de ponta para todos os fototipos de pele."
+        },
+        "en": {
+            "name": "Medical Laser Hair Removal",
+            "desc": "Safe, comfortable laser session engineered for every skin tone."
+        }
+    },
+    {
+        "id": "modelacao",
+        "cat": "hair",
+        "num": "02",
+        "priceAoa": 40000,
+        "dur": "60 min",
+        "img": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Modelação & Radiofrequência Corporal",
+            "desc": "Protocolo redutor de medidas, firmeza cutânea e drenagem especializada."
+        },
+        "en": {
+            "name": "Body Contouring & RF",
+            "desc": "Targeted sculpting, skin tightening, and specialized drainage."
+        }
+    },
+    {
+        "id": "harmonizacao",
+        "cat": "beauty",
+        "num": "03",
+        "priceAoa": 65000,
+        "dur": "60 min",
+        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Harmonização Facial & Avaliação",
+            "desc": "Planeamento estético individualizado para contorno, hidratação e rejuvenescimento natural."
+        },
+        "en": {
+            "name": "Facial Harmonization Consult",
+            "desc": "Bespoke facial balancing and natural rejuvenation plan."
+        }
+    },
+    {
+        "id": "limpeza",
+        "cat": "beauty",
+        "num": "04",
+        "priceAoa": 28000,
+        "dur": "60 min",
+        "img": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Limpeza Facial Profunda & Peeling",
+            "desc": "Extração suave, renovação celular e máscara calmante para luminosidade imediata."
+        },
+        "en": {
+            "name": "Deep Medical Facial & Peel",
+            "desc": "Gentle extraction, cellular renewal, and calming glow mask."
+        }
+    },
+    {
+        "id": "micro",
+        "cat": "beauty",
+        "num": "05",
+        "priceAoa": 45000,
+        "dur": "90 min",
+        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Micropigmentação Estética",
+            "desc": "Realce natural de sobrancelhas ou lábios com pigmentos dermatologicamente testados."
+        },
+        "en": {
+            "name": "Aesthetic Micropigmentation",
+            "desc": "Natural brow or lip enhancement with clinical pigments."
+        }
+    },
+    {
+        "id": "cirurgia",
+        "cat": "hair",
+        "num": "06",
+        "priceAoa": 30000,
+        "dur": "45 min",
+        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "pt": {
+            "name": "Consulta de Cirurgia Plástica",
+            "desc": "Avaliação privada e sigilosa no Belas Business Park com plano médico completo."
+        },
+        "en": {
+            "name": "Plastic Surgery Consultation",
+            "desc": "Private specialist assessment at Belas Business Park."
+        }
+    }
 ];
 
 const ARTISTS = [
@@ -161,7 +251,7 @@ const params = new URLSearchParams(window.location.search);
 let currentLang = params.get("lang") === "en" ? "en" : "pt";
 let currentCur = CURRENCIES[params.get("cur")?.toUpperCase()] ? params.get("cur").toUpperCase() : "AOA";
 let activeCat = "all";
-let selectedIds = new Set(["brushing"]);
+let selectedIds = new Set(["laser"]);
 let pickedArtist = "";
 let hasInitializedLang = false;
 
