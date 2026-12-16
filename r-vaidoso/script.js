@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 22000,
         "dur": "50 min",
-        "img": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-manicure.jpg",
         "pt": {
             "name": "Manicure & Verniz Gel",
             "desc": "Unhas impecáveis com preparação cuidada e cores de estação."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 28000,
         "dur": "55 min",
-        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-pedicure.jpg",
         "pt": {
             "name": "Pedicure Spa & Hidratação",
             "desc": "Cuidado completo dos pés com esfoliação e acabamento perfeito."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 24000,
         "dur": "40 min",
-        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-lashes.jpg",
         "pt": {
             "name": "Sobrancelhas & Lifting de Pestanas",
             "desc": "Realce natural e duradouro do olhar com design personalizado."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 36000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Limpeza Facial & Luminosidade",
             "desc": "Pele limpa, hidratada e revitalizada numa sessão confortável."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 20000,
         "dur": "35 min",
-        "img": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Depilação Profissional",
             "desc": "Atendimento cuidadoso com produtos suaves para peles delicadas."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 60000,
         "dur": "100 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Ritual R Vaidoso Completo",
             "desc": "Manicure Gel + Design de Sobrancelhas + Limpeza Facial numa só visita."

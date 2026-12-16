@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 38000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Microagulhamento Regenerativo",
             "desc": "Estímulo intensivo de colagénio para textura uniforme, poros e rejuvenescimento facial."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 26000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Drenagem Linfática & Modeladora",
             "desc": "Alívio imediato de retenção de líquidos com técnica manual de precisão."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 25000,
         "dur": "55 min",
-        "img": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Tratamento Facial Hidra-Glow",
             "desc": "Limpeza profunda, hidratação com ácido hialurónico e terapia LED calmante."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 28000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Massagem Relaxante Aromática",
             "desc": "Óleos essenciais quentes para descompressão muscular total no Hotel Baía Marina."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 20000,
         "dur": "45 min",
-        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-pedicure.jpg",
         "pt": {
             "name": "Podologia & Spa dos Pés",
             "desc": "Cuidado clínico e estético dos pés com hidratação intensiva e acabamento impecável."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 22000,
         "dur": "40 min",
-        "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Depilação Profissional Suave",
             "desc": "Protocolo higiénico de alta tolerância para pele sensível com pós-depilatório calmante."

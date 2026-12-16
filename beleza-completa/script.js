@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 28000,
         "dur": "50 min",
-        "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-haircut.jpg",
         "pt": {
             "name": "Corte de Mulher & Brushing",
             "desc": "Diagnóstico capilar, corte personalizado e brushing com movimento natural."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 75000,
         "dur": "150 min",
-        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-balayage.jpg",
         "pt": {
             "name": "Balayage & Iluminação",
             "desc": "Transição luminosa suave com proteção da fibra capilar e matização."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 45000,
         "dur": "90 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-balayage.jpg",
         "pt": {
             "name": "Coloração & Brilho Profundo",
             "desc": "Cobertura uniforme e nutrição pós-cor para brilho duradouro."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 40000,
         "dur": "110 min",
-        "img": "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-braids.jpg",
         "pt": {
             "name": "Tranças & Penteados",
             "desc": "Tranças modernas ou penteados de cerimónia com acabamento impecável."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 34000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Estética Facial & Cuidados",
             "desc": "Limpeza e hidratação facial para pele luminosa e cuidada."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 25000,
         "dur": "50 min",
-        "img": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-manicure.jpg",
         "pt": {
             "name": "Manicure & Verniz Gel",
             "desc": "Mãos cuidadas e elegantes para completar o teu visual em Braga."

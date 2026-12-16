@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 22000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Massagem Relaxante Completa",
             "desc": "Sessão revigorante de corpo inteiro com óleos aromáticos para aliviar o cansaço."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 42000,
         "dur": "120 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Ritual Dia de Spa Maria & Maria",
             "desc": "Esfoliação corporal, massagem relaxante e hidratação facial num ambiente sereno."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 18000,
         "dur": "90 min",
-        "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-braids.jpg",
         "pt": {
             "name": "Cabeleireiro, Tranças & Brushing",
             "desc": "Lavagem, hidratação, escova ou tranças com acabamento duradouro."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 14000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-pedicure.jpg",
         "pt": {
             "name": "Manicure & Pedicure Completa",
             "desc": "Cuidado completo de mãos e pés com esmaltação impecável ou verniz gel."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 8000,
         "dur": "40 min",
-        "img": "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=82",
+        "img": "../../assets/services/service-barber-beard.jpg",
         "pt": {
             "name": "Barbearia & Corte Masculino",
             "desc": "Corte moderno, degradê e acabamento de barba com higiene e conforto."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 20000,
         "dur": "50 min",
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Limpeza Facial & Máscara Calmante",
             "desc": "Renovação suave da pele com hidratação profunda e massagem facial."

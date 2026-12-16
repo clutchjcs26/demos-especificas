@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 38000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Limpeza Facial Profunda",
             "desc": "Higienização completa, extração delicada e máscara hidratante adaptada ao tipo de pele."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 42000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Tratamento Corporal Modelador",
             "desc": "Sessão focada em firmeza, drenagem e remodelação corporal visível."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 35000,
         "dur": "50 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Massagem de Relaxamento",
             "desc": "Descompressão muscular com óleos essenciais mornos num ambiente tranquilo em Braga."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 22000,
         "dur": "45 min",
-        "img": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-manicure.jpg",
         "pt": {
             "name": "Manicure & Verniz Gel",
             "desc": "Arranjo cuidado das unhas com acabamento elegante e alta durabilidade."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 24000,
         "dur": "40 min",
-        "img": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Depilação Profissional",
             "desc": "Técnica confortável e higiénica com cuidado pós-depilatório suavizante."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 18000,
         "dur": "35 min",
-        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-lashes.jpg",
         "pt": {
             "name": "Design de Sobrancelhas & Pestanas",
             "desc": "Definição harmoniosa das sobrancelhas e realce natural do olhar."

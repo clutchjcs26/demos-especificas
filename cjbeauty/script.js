@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 25000,
         "dur": "90 min",
-        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-lashes.jpg",
         "pt": {
             "name": "Extensão de Pestanas Naturalista",
             "desc": "Aplicação fio-a-fio ultra-leve desenhada para realçar o olhar sem pesar."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 32000,
         "dur": "110 min",
-        "img": "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-lashes.jpg",
         "pt": {
             "name": "Volume Brasileiro / Volume Suave",
             "desc": "Densidade elegante com retenção prolongada e curvatura sob medida."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 20000,
         "dur": "55 min",
-        "img": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-lashes.jpg",
         "pt": {
             "name": "Lash Lifting & Nutrição",
             "desc": "Curvatura natural das tuas próprias pestanas com queratina e tintura profunda."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 12000,
         "dur": "35 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-brows.jpg",
         "pt": {
             "name": "Design Estratégico de Sobrancelhas",
             "desc": "Visagismo e mapeamento milimétrico respeitando a arquitetura natural do rosto."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 22000,
         "dur": "50 min",
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-brows.jpg",
         "pt": {
             "name": "Brow Lamination & Hidratação",
             "desc": "Alinhamento impecável com efeito cheio, moderno e nutrido por semanas."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 28000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Estética Facial Regenerativa",
             "desc": "Protocolo suave de renovação e brilho para complementar o enquadramento do olhar."

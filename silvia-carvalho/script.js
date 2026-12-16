@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 35000,
         "dur": "55 min",
-        "img": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Massagem Terapêutica Localizada",
             "desc": "Alívio profundo de contraturas cervicais, ombros e zona lombar."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 38000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Drenagem Linfática Manual",
             "desc": "Técnica suave que estimula a circulação e reduz a sensação de pernas cansadas."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 30000,
         "dur": "45 min",
-        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Massagem de Relaxamento Global",
             "desc": "Pausa restauradora com aromaterapia para reduzir o stress do dia a dia."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 40000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Tratamento Facial Personalizado",
             "desc": "Diagnóstico cutâneo, limpeza suave e ativos hidratantes para luminosidade."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 42000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Esfoliação & Hidratação Corporal",
             "desc": "Renovação completa da pele deixando-a sedosa, nutrida e revitalizada."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 68000,
         "dur": "110 min",
-        "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Ritual Equilíbrio Total",
             "desc": "Combinação de tratamento facial personalizado + massagem terapêutica."

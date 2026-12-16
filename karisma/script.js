@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 35000,
         "dur": "45 min",
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-laser.jpg",
         "pt": {
             "name": "Depilação a Laser Médica",
             "desc": "Sessão segura e confortável com tecnologia de ponta para todos os fototipos de pele."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 40000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-massage.jpg",
         "pt": {
             "name": "Modelação & Radiofrequência Corporal",
             "desc": "Protocolo redutor de medidas, firmeza cutânea e drenagem especializada."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 65000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-laser.jpg",
         "pt": {
             "name": "Harmonização Facial & Avaliação",
             "desc": "Planeamento estético individualizado para contorno, hidratação e rejuvenescimento natural."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 28000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Limpeza Facial Profunda & Peeling",
             "desc": "Extração suave, renovação celular e máscara calmante para luminosidade imediata."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 45000,
         "dur": "90 min",
-        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-brows.jpg",
         "pt": {
             "name": "Micropigmentação Estética",
             "desc": "Realce natural de sobrancelhas ou lábios com pigmentos dermatologicamente testados."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 30000,
         "dur": "45 min",
-        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-laser.jpg",
         "pt": {
             "name": "Consulta de Cirurgia Plástica",
             "desc": "Avaliação privada e sigilosa no Belas Business Park com plano médico completo."

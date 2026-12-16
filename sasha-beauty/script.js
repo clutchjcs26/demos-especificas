@@ -149,7 +149,7 @@ const TREATMENTS = [
         "num": "01",
         "priceAoa": 18000,
         "dur": "50 min",
-        "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-haircut.jpg",
         "pt": {
             "name": "Brushing & Hidratação Capilar",
             "desc": "Lavagem nutritiva, hidratação profunda e escova com brilho duradouro."
@@ -165,7 +165,7 @@ const TREATMENTS = [
         "num": "02",
         "priceAoa": 25000,
         "dur": "120 min",
-        "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-braids.jpg",
         "pt": {
             "name": "Tranças & Penteados de Assinatura",
             "desc": "Acabamento leve, simétrico e cuidadoso para proteger o cabelo natural."
@@ -181,7 +181,7 @@ const TREATMENTS = [
         "num": "03",
         "priceAoa": 14000,
         "dur": "60 min",
-        "img": "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-manicure.jpg",
         "pt": {
             "name": "Manicure em Gel & Nail Art",
             "desc": "Alongamento ou banho de gel com cuticulagem russa e brilho espelhado."
@@ -197,7 +197,7 @@ const TREATMENTS = [
         "num": "04",
         "priceAoa": 15000,
         "dur": "50 min",
-        "img": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-pedicure.jpg",
         "pt": {
             "name": "Pedicure Spa & Esfoliação",
             "desc": "Cuidado completo dos pés com esfoliação aromática e verniz gel."
@@ -213,7 +213,7 @@ const TREATMENTS = [
         "num": "05",
         "priceAoa": 28000,
         "dur": "65 min",
-        "img": "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-makeup.jpg",
         "pt": {
             "name": "Maquilhagem Social & Eventos",
             "desc": "Pele luminosa e acabamento à prova de calor para festas, jantares e sessões."
@@ -229,7 +229,7 @@ const TREATMENTS = [
         "num": "06",
         "priceAoa": 45000,
         "dur": "120 min",
-        "img": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=82",
+        "img": "../assets/services/service-facial.jpg",
         "pt": {
             "name": "Pack Sasha Beauty VIP",
             "desc": "Brushing + Manicure Gel + Maquilhagem Social numa única marcação."
