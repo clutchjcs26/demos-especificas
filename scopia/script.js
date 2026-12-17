@@ -7,20 +7,20 @@ const CURRENCIES = {
 
 const TRANSLATIONS = {
     pt: {
-        pageTitle: "Clínica Máxima Estética — Estética Médica & Exames · Maculusso",
-        "brand.sub": "Estética Médica & Exames · Maculusso",
+        pageTitle: "Centro de Diagnóstico Scopia — Diagnóstico & Gastroenterologia · Luanda",
+        "brand.sub": "Diagnóstico & Gastroenterologia · Luanda",
         "nav.stats": "Indicadores",
         "nav.spec": "Especialidades",
         "nav.team": "Corpo Clínico",
         "nav.book": "Agendar",
         "header.cta": "Marcar Consulta ↗",
         "header.ctaMobile": "Agendar no WhatsApp",
-        "hero.status": "Vagas disponíveis hoje · Maculusso · Av. Cmdt. Valódia",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Medicina estética</span></span><span class="mask-line"><span class="mask-inner"><em>com rigor clínico</em></span></span><span class="mask-line"><span class="mask-inner">no Maculusso.</span></span>',
+        "hero.status": "Vagas disponíveis hoje · Cruzeiro · Av. Cmdt. Valódia",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Diagnóstico avançado</span></span><span class="mask-line"><span class="mask-inner"><em>com precisão clínica</em></span></span><span class="mask-line"><span class="mask-inner">em Luanda.</span></span>',
         "hero.lead": "Consultas com honorários transparentes, ECG e análises clínicas no local, e laudos enviados em PDF em 24 horas — agendamento direto no WhatsApp.",
         "hero.ctaPrimary": "Agendar Consulta →",
         "hero.ctaSecondary": "Explorar Especialidades",
-        "tele.kicker": "PROTOCOLO MÁXIMA",
+        "tele.kicker": "PROTOCOLO SCOPIA",
         "tele.title": "Resultados digitais em 24h",
         "tele.desc": "Seg–Sáb · 07h30–20h00 · Atendimento bilingue PT/EN",
         "stat.s1": "Consultas realizadas",
@@ -37,7 +37,7 @@ const TRANSLATIONS = {
         "team.lead": "Clica num médico para incluir a sua preferência diretamente no pedido de consulta.",
         "book.eyebrow": "Receção Digital · WhatsApp",
         "book.title": "Marca a tua consulta <em>em 40 segundos.</em>",
-        "book.lead": "Sem chamadas em espera. Preenche os dados abaixo para enviar o pedido estruturado diretamente à receção da Clínica Máxima Estética.",
+        "book.lead": "Sem chamadas em espera. Preenche os dados abaixo para enviar o pedido estruturado diretamente à receção da Centro de Diagnóstico Scopia.",
         "hours.locLabel": "UNIDADES",
         "hours.timeLabel": "HORÁRIO",
         "hours.timeVal": "Segunda a Sábado · 07h30 – 20h00",
@@ -66,7 +66,7 @@ const TRANSLATIONS = {
         toastPicked: "selecionada para agendamento",
         errName: "Indica o nome do paciente para enviar o pedido.",
         okWa: "A abrir o WhatsApp com o agendamento pronto...",
-        waHead: "Olá Clínica Clínica Máxima Estética! Gostaria de agendar uma consulta:",
+        waHead: "Olá Clínica Centro de Diagnóstico Scopia! Gostaria de agendar uma consulta:",
         waPatient: "Paciente",
         waSpec: "Especialidade",
         waDoc: "Médico",
@@ -74,20 +74,20 @@ const TRANSLATIONS = {
         waFee: "Valor estimado",
     },
     en: {
-        pageTitle: "Clínica Máxima Estética — Medical Aesthetics & Lab · Maculusso",
-        "brand.sub": "Medical Aesthetics & Lab · Maculusso",
+        pageTitle: "Centro de Diagnóstico Scopia — Diagnostics & Gastroenterology · Luanda",
+        "brand.sub": "Diagnostics & Gastroenterology · Luanda",
         "nav.stats": "Metrics",
         "nav.spec": "Specialties",
         "nav.team": "Doctors",
         "nav.book": "Book Visit",
         "header.cta": "Book Visit ↗",
         "header.ctaMobile": "Book on WhatsApp",
-        "hero.status": "Same-day slots open · Maculusso · Av. Cmdt. Valódia",
+        "hero.status": "Same-day slots open · Cruzeiro · Av. Cmdt. Valódia",
         "hero.title": '<span class="mask-line"><span class="mask-inner">Calm healthcare,</span></span><span class="mask-line"><span class="mask-inner"><em>clear precision</em></span></span><span class="mask-line"><span class="mask-inner">and zero queues.</span></span>',
         "hero.lead": "Transparent fees, on-site ECG & clinical lab, and digital PDF reports delivered in 24 hours — direct scheduling on WhatsApp.",
         "hero.ctaPrimary": "Book Consultation →",
         "hero.ctaSecondary": "Explore Specialties",
-        "tele.kicker": "MÁXIMA STANDARD",
+        "tele.kicker": "SCOPIA STANDARD",
         "tele.title": "Digital lab reports in 24h",
         "tele.desc": "Mon–Sat · 07:30–20:00 · Bilingual PT/EN care",
         "stat.s1": "Consultations delivered",
@@ -104,7 +104,7 @@ const TRANSLATIONS = {
         "team.lead": "Tap a physician to attach your preference automatically to your appointment request.",
         "book.eyebrow": "Digital Front Desk · WhatsApp",
         "book.title": "Schedule your visit <em>in 40 seconds.</em>",
-        "book.lead": "No hold music. Complete the brief below to send a structured request directly to Clínica Máxima Estética reception.",
+        "book.lead": "No hold music. Complete the brief below to send a structured request directly to Centro de Diagnóstico Scopia reception.",
         "hours.locLabel": "LOCATIONS",
         "hours.timeLabel": "HOURS",
         "hours.timeVal": "Monday to Saturday · 07:30 – 20:00",
@@ -133,7 +133,7 @@ const TRANSLATIONS = {
         toastPicked: "selected for your visit",
         errName: "Please enter the patient's name to send the request.",
         okWa: "Opening WhatsApp with your appointment request...",
-        waHead: "Hi Clínica Máxima Estética Clinic! I would like to schedule an appointment:",
+        waHead: "Hi Centro de Diagnóstico Scopia Clinic! I would like to schedule an appointment:",
         waPatient: "Patient",
         waSpec: "Specialty",
         waDoc: "Doctor",
@@ -146,93 +146,93 @@ const SPECIALTIES = [
     {
         "value": "general",
         "num": "01",
-        "priceAoa": 30000,
+        "priceAoa": 35000,
         "isFrom": false,
-        "img": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=84",
+        "img": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=84",
         "pt": {
-            "short": "Estética Facial",
-            "status": "Avaliação médica",
-            "note": "Protocolo facial",
-            "title": "Medicina Estética Facial",
-            "desc": "Diagnóstico facial médico, harmonização, toxina botulínica e bioestimuladores com resultados naturais.",
+            "short": "Endoscopia",
+            "status": "Alta precisão",
+            "note": "Exame endoscópico",
+            "title": "Endoscopia Digestiva Alta",
+            "desc": "Exame diagnóstico de precisão com conforto, protocolo seguro e relatório médico detalhado no próprio dia.",
             "items": [
-                "Avaliação médica personalizada",
-                "Protocolos seguros e certificados",
-                "Acompanhamento pós-procedimento"
+                "Equipamento de alta definição",
+                "Acompanhamento especializado",
+                "Relatório claro e entrega rápida"
             ]
         },
         "en": {
-            "short": "Facial Aesthetics",
-            "status": "Doctor led",
-            "note": "Facial consult",
-            "title": "Facial Medical Aesthetics",
-            "desc": "Medical facial assessment, harmonization, and biostimulators for natural results.",
+            "short": "Endoscopy",
+            "status": "High precision",
+            "note": "Diagnostic exam",
+            "title": "Upper GI Endoscopy",
+            "desc": "High-definition endoscopic examination with patient comfort and clear same-day reporting.",
             "items": [
-                "Personalized medical evaluation",
-                "Certified clinical protocols",
-                "Post-procedure follow-up"
+                "High-definition imaging",
+                "Specialist clinical team",
+                "Clear rapid medical report"
             ]
         }
     },
     {
         "value": "pediatrics",
         "num": "02",
-        "priceAoa": 45000,
-        "isFrom": true,
-        "img": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=84",
+        "priceAoa": 25000,
+        "isFrom": false,
+        "img": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=84",
         "pt": {
-            "short": "Bloco Cirúrgico",
-            "status": "Consulta pré-op",
-            "note": "Cirurgia plástica",
-            "title": "Avaliação Cirúrgica & Bloco",
-            "desc": "Consulta pré-operatória especializada em cirurgia plástica e procedimentos em bloco cirúrgico equipado.",
+            "short": "Gastroenterologia",
+            "status": "Vagas abertas",
+            "note": "Consulta especialista",
+            "title": "Consulta de Gastroenterologia",
+            "desc": "Avaliação clínica especializada para saúde digestiva, prevenção e acompanhamento terapêutico contínuo.",
             "items": [
-                "Bloco cirúrgico próprio no Maculusso",
-                "Equipa médica experiente",
-                "Segurança e privacidade total"
+                "Diagnóstico atento e individualizado",
+                "Plano terapêutico claro",
+                "Agendamento direto sem espera"
             ]
         },
         "en": {
-            "short": "Surgical Suite",
-            "status": "Pre-op consult",
-            "note": "Plastic surgery",
-            "title": "Surgical Consultation & Suite",
-            "desc": "Specialized pre-op plastic surgery evaluation and procedures in an equipped surgical suite.",
+            "short": "Gastroenterology",
+            "status": "Slots open",
+            "note": "Specialist visit",
+            "title": "Gastroenterology Consultation",
+            "desc": "Specialist medical consultation for digestive health, prevention, and ongoing care.",
             "items": [
-                "On-site surgical suite",
-                "Experienced surgical team",
-                "Full safety & privacy"
+                "Attentive clinical evaluation",
+                "Clear treatment plan",
+                "Direct scheduling with zero wait"
             ]
         }
     },
     {
         "value": "cardiology",
         "num": "03",
-        "priceAoa": 25000,
-        "isFrom": false,
-        "img": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=84",
+        "priceAoa": 45000,
+        "isFrom": true,
+        "img": "https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=84",
         "pt": {
-            "short": "Laser Médico",
-            "status": "Alta precisão",
-            "note": "Dermatologia",
-            "title": "Dermatologia & Laser Médico",
-            "desc": "Tratamento de manchas, rejuvenescimento a laser, acne e cuidados avançados para saúde da pele.",
+            "short": "Colonoscopia",
+            "status": "Protocolo seguro",
+            "note": "Rastreio & Exame",
+            "title": "Colonoscopia & Rastreio",
+            "desc": "Exame preventivo e diagnóstico com preparação acompanhada passo a passo pela nossa equipa clínica.",
             "items": [
-                "Tecnologia laser de precisão",
-                "Planos para cada fototipo",
-                "Acompanhamento dermatológico"
+                "Orientação pré-exame via WhatsApp",
+                "Ambiente clínico sereno e seguro",
+                "Acompanhamento pós-exame"
             ]
         },
         "en": {
-            "short": "Medical Laser",
-            "status": "High precision",
-            "note": "Dermatology",
-            "title": "Dermatology & Medical Laser",
-            "desc": "Pigmentation care, laser rejuvenation, and advanced dermatological treatments.",
+            "short": "Colonoscopy",
+            "status": "Safe protocol",
+            "note": "Screening exam",
+            "title": "Colonoscopy & Screening",
+            "desc": "Preventive diagnostic screening with step-by-step preparation guided by our clinical team.",
             "items": [
-                "Precision laser technology",
-                "Tailored skin phototype plans",
-                "Dermatologist oversight"
+                "Pre-exam guidance via WhatsApp",
+                "Calm, safe clinical suite",
+                "Post-exam follow-up"
             ]
         }
     },
@@ -243,27 +243,27 @@ const SPECIALTIES = [
         "isFrom": true,
         "img": "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1000&q=84",
         "pt": {
-            "short": "Laboratório",
+            "short": "Check-up & Lab",
             "status": "Laudo em 24h",
-            "note": "Exames clínicos",
-            "title": "Laboratório & Exames Clínicos",
-            "desc": "Exames pré-operatórios e análises laboratoriais completas com entrega rápida de relatórios.",
+            "note": "Exames complementares",
+            "title": "Exames Complementares & Check-up",
+            "desc": "Análises clínicas complementares e check-up preventivo integrado com os nossos especialistas.",
             "items": [
-                "Exames pré-operatórios no local",
+                "Colheita rápida no centro",
                 "Resultados digitais em 24h",
-                "Atendimento sem filas"
+                "Integração direta com o médico"
             ]
         },
         "en": {
-            "short": "Laboratory",
+            "short": "Checkup & Lab",
             "status": "24h reports",
-            "note": "Clinical exams",
-            "title": "Laboratory & Clinical Exams",
-            "desc": "Pre-op screenings and full laboratory panels with rapid digital delivery.",
+            "note": "Lab panels",
+            "title": "Lab & Preventive Checkup",
+            "desc": "Complementary clinical lab work and preventive panels integrated with our specialists.",
             "items": [
-                "On-site pre-op screenings",
+                "Fast on-site collection",
                 "24h digital results",
-                "Zero waiting queues"
+                "Direct specialist review"
             ]
         }
     }
@@ -383,7 +383,7 @@ bookingForm.addEventListener("submit", (e) => {
     const s = SPECIALTIES.find((x) => x.value === bookingForm.elements.specialty.value) || SPECIALTIES[0];
     const msg = `${dict.waHead}\n\n${dict.waPatient}: ${name}\n${dict.waSpec}: ${s[currentLang].title}\n${dict.waDoc}: ${bookingForm.elements.doctor.value}\n${dict.waWhen}: ${bookingForm.elements.day.value} · ${bookingForm.elements.period.value}\n${dict.waFee}: ${formatPrice(s.priceAoa, s.isFrom)}`;
     formStatus.textContent = dict.okWa;
-    window.open(`https://wa.me/244924515050?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+    window.open(`https://wa.me/244922655603?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
 });
 
 const progressBar = document.getElementById("scroll-progress");
